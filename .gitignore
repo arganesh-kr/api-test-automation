@@ -1,0 +1,24 @@
+# Ignore Python, Java, Node, and common build artifacts
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Java
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports
+reports/
